@@ -1,0 +1,2 @@
+/Users/leonardocaracho/Development/transportation-driver-mobile/packages/brother_printer/example/android/app/.cxx/Debug/5o2x6240/x86/CMakeFiles/edit_cache.dir
+/Users/leonardocaracho/Development/transportation-driver-mobile/packages/brother_printer/example/android/app/.cxx/Debug/5o2x6240/x86/CMakeFiles/rebuild_cache.dir

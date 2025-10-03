@@ -1,0 +1,1 @@
+/Users/leonardocaracho/Development/transportation-driver-mobile/packages/brother_printer/example/build/app/intermediates/cxx/Debug/5o2x6240/obj/x86_64
