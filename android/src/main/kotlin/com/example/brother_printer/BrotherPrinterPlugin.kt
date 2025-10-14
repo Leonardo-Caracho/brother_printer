@@ -289,14 +289,14 @@ class BrotherPrinterPlugin : FlutterPlugin, MethodCallHandler, ActivityAware, Co
 
         context?.registerReceiver(discoveryReceiver, filter)
 
-        // Set a 8-second timeout
+        // Set a 15-second timeout (Android's default discovery is ~12 seconds)
         timeoutHandler.postDelayed({
             if (!isSearchComplete) {
                 isSearchComplete = true
                 context?.unregisterReceiver(discoveryReceiver)
                 result.success(uniqueDevices.values.toList())
             }
-        }, 6000)
+        }, 15000)
 
         // Cancel any ongoing discovery before starting a new one
         if (adapter.isDiscovering) {

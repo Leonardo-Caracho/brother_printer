@@ -282,6 +282,7 @@ const brotherModels = [
   BRLMPrinterModelMW_260MFi,
   BRLMPrinterModelMW_170,
   BRLMPrinterModelMW_270,
+  BRLMPrinterModelRJ_4030,
   BRLMPrinterModelRJ_4030Ai,
   BRLMPrinterModelRJ_4040,
   BRLMPrinterModelRJ_3050,
